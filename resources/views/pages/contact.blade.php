@@ -1,19 +1,19 @@
 @extends('layouts.app')
 
-@section('title', 'Contact SteriPath')
-@section('meta_description', 'Contact SteriPath Biohazard Cleanup for emergency biohazard dispatch across Dallas–Fort Worth.')
+@section('title', 'Contact Ashcroft Scene Recovery')
+@section('meta_description', 'Contact Ashcroft Scene Recovery for emergency crime scene cleanup dispatch across Phoenix and Scottsdale.')
 
 @section('content')
 <section class="section">
     <div class="wrap grid-2">
         <div>
             <h2>Dispatch & intake</h2>
-            <p class="lede">Tell us about the situation. We’ll confirm discreet arrival, PPE requirements, and a written remediation scope for Dallas–Fort Worth properties.</p>
+            <p class="lede">Tell us about the situation. We’ll confirm discreet arrival, PPE requirements, and a written remediation scope for Phoenix metro properties.</p>
             <div class="panel">
-                <p><strong>Phone:</strong> (214) 555-0188</p>
-                <p><strong>Email:</strong> hello@steripathbio.com</p>
-                <p><strong>Service area:</strong> Columbus, Dublin, Westerville & Dallas–Fort Worth</p>
-                <p><strong>WhatsApp:</strong> <a href="https://wa.me/12145550188" target="_blank" rel="noopener">Chat now</a></p>
+                <p><strong>Phone:</strong> (602) 555-0147</p>
+                <p><strong>Email:</strong> hello@ashcroftscene.com</p>
+                <p><strong>Service area:</strong> Phoenix, Scottsdale, Tempe, Mesa & Valley cities</p>
+                <p><strong>WhatsApp:</strong> <a href="https://wa.me/16025550147" target="_blank" rel="noopener">Chat now</a></p>
             </div>
         </div>
         <div>
@@ -37,7 +37,7 @@
                 </div>
                 <div>
                     <label for="subject">Subject</label>
-                    <input id="subject" name="subject" value="{{ old('subject') }}" placeholder="Trauma cleanup / disinfection / vehicle">
+                    <input id="subject" name="subject" value="{{ old('subject') }}" placeholder="Crime scene / trauma / vehicle">
                 </div>
                 <div>
                     <label for="message">Message</label>

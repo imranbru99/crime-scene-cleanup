@@ -32,7 +32,7 @@ class AiStudio extends Page implements HasForms
     {
         $this->form->fill([
             'type' => 'blog',
-            'prompt' => 'How ATP verification supports biohazard cleanup documentation',
+            'prompt' => 'How ATP verification supports crime scene cleanup documentation',
         ]);
     }
 

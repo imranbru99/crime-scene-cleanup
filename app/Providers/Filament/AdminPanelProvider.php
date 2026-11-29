@@ -26,9 +26,9 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('SteriPath Biohazard')
+            ->brandName('Ashcroft Scene Recovery')
             ->colors([
-                'primary' => Color::hex('#0d9488'),
+                'primary' => Color::hex('#d4a017'),
                 'gray' => Color::Slate,
             ])
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\\Filament\\Resources')

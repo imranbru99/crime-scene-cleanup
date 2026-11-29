@@ -4,23 +4,23 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'SteriPath Biohazard Cleanup') — DFW Biohazard Remediation</title>
-    <meta name="description" content="@yield('meta_description', 'SteriPath Biohazard Cleanup provides trauma, unattended death, crime-scene, hoarding, vehicle, and commercial disinfection across Dallas–Fort Worth.')">
+    <title>@yield('title', 'Ashcroft Scene Recovery') — Phoenix Crime Scene Cleanup</title>
+    <meta name="description" content="@yield('meta_description', 'Ashcroft Scene Recovery provides discreet crime scene cleanup, trauma remediation, blood & fluid recovery, and vehicle scene restoration across Phoenix and Scottsdale.')">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --ink: #071a24;
-            --signal: #19c3b2;
-            --signal-deep: #0e9a8c;
-            --alert: #ff7a59;
-            --steel: #5a7380;
-            --mist: #e3eef2;
-            --panel: #edf5f7;
+            --ink: #141c24;
+            --signal: #d4a017;
+            --signal-deep: #b07f0c;
+            --alert: #3d7ea6;
+            --steel: #5c6b7a;
+            --mist: #e9eef3;
+            --panel: #f0f4f8;
             --white: #ffffff;
-            --font-display: "Bricolage Grotesque", sans-serif;
-            --font-body: "Figtree", sans-serif;
+            --font-display: "Syne", sans-serif;
+            --font-body: "Public Sans", sans-serif;
         }
         * { box-sizing: border-box; }
         html { scroll-behavior: smooth; }
@@ -29,9 +29,9 @@
             font-family: var(--font-body);
             color: var(--ink);
             background:
-                radial-gradient(1100px 520px at 90% -8%, rgba(25,195,178,.18), transparent 55%),
-                radial-gradient(880px 460px at -8% 18%, rgba(255,122,89,.12), transparent 50%),
-                linear-gradient(180deg, #f2f8fa 0%, var(--mist) 48%, #d4e3ea 100%);
+                radial-gradient(1000px 480px at 88% -10%, rgba(212,160,23,.16), transparent 55%),
+                radial-gradient(820px 420px at -10% 22%, rgba(61,126,166,.14), transparent 52%),
+                linear-gradient(180deg, #f4f7fa 0%, var(--mist) 46%, #d8e2eb 100%);
             min-height: 100vh;
         }
         a { color: inherit; text-decoration: none; }
@@ -39,7 +39,7 @@
         .site-header {
             position: sticky; top: 0; z-index: 40;
             backdrop-filter: blur(12px);
-            background: rgba(7,26,36,.92);
+            background: rgba(20,28,36,.93);
             border-bottom: 1px solid rgba(255,255,255,.08);
         }
         .nav {
@@ -49,7 +49,7 @@
         .brand {
             font-family: var(--font-display);
             letter-spacing: -.02em;
-            font-size: 1.3rem;
+            font-size: 1.28rem;
             color: #fff;
             font-weight: 800;
         }
@@ -59,12 +59,12 @@
         .nav-links a:hover { color: #fff; }
         .btn {
             display: inline-flex; align-items: center; justify-content: center;
-            gap: .4rem; padding: .75rem 1.2rem; border-radius: .25rem;
+            gap: .4rem; padding: .75rem 1.2rem; border-radius: .2rem;
             font-weight: 700; border: 0; cursor: pointer;
             transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
         }
         .btn:hover { transform: translateY(-1px); }
-        .btn-primary { background: var(--signal); color: var(--ink); box-shadow: 0 10px 24px rgba(25,195,178,.28); }
+        .btn-primary { background: var(--signal); color: var(--ink); box-shadow: 0 10px 24px rgba(212,160,23,.28); }
         .btn-primary:hover { background: var(--signal-deep); color: #fff; }
         .btn-ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.28); }
         .btn-dark { background: var(--ink); color: #fff; }
@@ -76,13 +76,13 @@
             overflow: hidden;
             color: #fff;
             background:
-                linear-gradient(108deg, rgba(7,26,36,.94) 0%, rgba(7,26,36,.58) 48%, rgba(7,26,36,.32) 100%),
-                url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+                linear-gradient(108deg, rgba(20,28,36,.94) 0%, rgba(20,28,36,.58) 48%, rgba(20,28,36,.3) 100%),
+                url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
         }
         .hero-inner { padding: 5.5rem 0 4rem; max-width: 680px; animation: rise .8s ease both; }
         .hero h1 {
             font-family: var(--font-display);
-            font-size: clamp(2.5rem, 6.8vw, 4.3rem);
+            font-size: clamp(2.5rem, 6.8vw, 4.2rem);
             line-height: .96;
             margin: 0 0 1rem;
             letter-spacing: -.03em;
@@ -112,14 +112,14 @@
         .service-tile:hover img { transform: scale(1.06); }
         .service-tile::after {
             content: ""; position: absolute; inset: 0; z-index: -1;
-            background: linear-gradient(180deg, rgba(7,26,36,.12), rgba(7,26,36,.9));
+            background: linear-gradient(180deg, rgba(20,28,36,.12), rgba(20,28,36,.9));
         }
         .service-tile .pad { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.25rem; }
         .service-tile h3 { margin: 0 0 .35rem; font-family: var(--font-display); letter-spacing: -.01em; }
         .service-tile p { margin: 0; color: rgba(255,255,255,.85); font-size: .92rem; }
         .panel {
             background: rgba(255,255,255,.76);
-            border: 1px solid rgba(7,26,36,.06);
+            border: 1px solid rgba(20,28,36,.06);
             padding: 1.4rem;
         }
         .panel h3 { margin: 0 0 .5rem; font-family: var(--font-display); letter-spacing: -.01em; }
@@ -138,12 +138,12 @@
         form.stack { display: grid; gap: .85rem; }
         label { font-weight: 600; font-size: .9rem; }
         input, textarea, select {
-            width: 100%; padding: .8rem .9rem; border: 1px solid rgba(7,26,36,.14);
-            background: #fff; font: inherit; border-radius: .25rem;
+            width: 100%; padding: .8rem .9rem; border: 1px solid rgba(20,28,36,.14);
+            background: #fff; font: inherit; border-radius: .2rem;
         }
         .flash {
-            background: rgba(25,195,178,.12); border: 1px solid rgba(25,195,178,.35);
-            color: #0a5c54; padding: .9rem 1rem; margin-bottom: 1rem;
+            background: rgba(212,160,23,.14); border: 1px solid rgba(212,160,23,.4);
+            color: #6b5208; padding: .9rem 1rem; margin-bottom: 1rem;
         }
         .site-footer {
             background: var(--ink); color: rgba(255,255,255,.78); padding: 2.5rem 0;
@@ -166,13 +166,13 @@
             font-weight: 700; cursor: pointer; width: 100%;
         }
         .chat-panel {
-            display: none; background: #fff; border: 1px solid rgba(7,26,36,.1);
-            box-shadow: 0 18px 40px rgba(7,26,36,.18); overflow: hidden;
+            display: none; background: #fff; border: 1px solid rgba(20,28,36,.1);
+            box-shadow: 0 18px 40px rgba(20,28,36,.18); overflow: hidden;
         }
         .chat-panel.open { display: block; animation: rise .25s ease; }
         .chat-log { height: 240px; overflow: auto; padding: .9rem; background: var(--panel); }
         .bubble { margin: .4rem 0; padding: .65rem .75rem; border-radius: .4rem; max-width: 90%; font-size: .9rem; line-height: 1.4; }
-        .bubble.bot { background: #fff; border: 1px solid rgba(7,26,36,.08); }
+        .bubble.bot { background: #fff; border: 1px solid rgba(20,28,36,.08); }
         .bubble.user { background: var(--ink); color: #fff; margin-left: auto; }
         .chat-form { display: flex; gap: .4rem; padding: .65rem; }
         .chat-form input { flex: 1; }
@@ -190,7 +190,7 @@
 <body>
 <header class="site-header">
     <div class="wrap nav">
-        <a class="brand" href="{{ route('home') }}">Steri<span>Path</span></a>
+        <a class="brand" href="{{ route('home') }}">Ashcroft <span>Scene</span></a>
         <nav class="nav-links">
             <a href="{{ route('services') }}">Services</a>
             <a href="{{ route('about') }}">About</a>
@@ -208,25 +208,25 @@
 
 <footer class="site-footer">
     <div class="wrap">
-        <div class="brand">Steri<span>Path</span> Biohazard Cleanup</div>
-        <p>Dallas · Fort Worth · Arlington · Plano — DFW trauma & biohazard remediation.</p>
-        <p style="margin-top:1rem;font-size:.9rem;">(214) 555-0188 · hello@steripathbio.com · <a href="/admin" style="color:var(--signal)">Admin ERP</a></p>
+        <div class="brand">Ashcroft <span>Scene</span> Recovery</div>
+        <p>Phoenix · Scottsdale · Tempe · Mesa — discreet crime scene & trauma cleanup.</p>
+        <p style="margin-top:1rem;font-size:.9rem;">(602) 555-0147 · hello@ashcroftscene.com · <a href="/admin" style="color:var(--signal)">Admin ERP</a></p>
     </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/12145550188" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+<a class="wa-float" href="https://wa.me/16025550147" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
 
 <div class="chat-widget" id="ch-chat">
     <div class="chat-panel" id="chat-panel">
         <div class="chat-log" id="chat-log">
-            <div class="bubble bot">Hi — ask SteriPath about trauma cleanup, unattended death, crime-scene biohazard, vehicle disinfection, or 24/7 DFW dispatch.</div>
+            <div class="bubble bot">Hi — ask Ashcroft about crime scene cleanup, trauma remediation, blood & fluid recovery, vehicle scenes, or 24/7 Phoenix dispatch.</div>
         </div>
         <form class="chat-form" id="chat-form">
-            <input type="text" id="chat-input" placeholder="Ask about biohazard cleanup…" required maxlength="2000">
+            <input type="text" id="chat-input" placeholder="Ask about crime scene cleanup…" required maxlength="2000">
             <button class="btn btn-primary" type="submit">Send</button>
         </form>
     </div>
-    <button class="chat-toggle" type="button" id="chat-toggle">AI Biohazard Assistant</button>
+    <button class="chat-toggle" type="button" id="chat-toggle">AI Scene Assistant</button>
 </div>
 
 <script>
@@ -264,7 +264,7 @@
             const data = await res.json();
             add(data.reply || 'Something went wrong.', 'bot');
         } catch (err) {
-            add('Network error — please try again or call (214) 555-0188.', 'bot');
+            add('Network error — please try again or call (602) 555-0147.', 'bot');
         }
     });
 })();

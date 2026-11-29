@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
 @section('title', 'Knowledge Base')
-@section('meta_description', 'Common biohazard issues, step-by-step guides, admin manual, and troubleshooting for SteriPath Biohazard Cleanup.')
+@section('meta_description', 'Common crime scene cleanup issues, step-by-step guides, admin manual, and troubleshooting for Ashcroft Scene Recovery.')
 
 @section('content')
 <section class="section">
     <div class="wrap">
         <h2>Knowledge base</h2>
-        <p class="lede">Common issues, remediation guides, admin manual notes, and troubleshooting for SteriPath biohazard operations.</p>
+        <p class="lede">Common issues, remediation guides, admin manual notes, and troubleshooting for Ashcroft scene recovery operations.</p>
         @foreach($articles as $category => $items)
             <h3 style="font-family:var(--font-display);text-transform:capitalize;margin:2rem 0 .8rem;">{{ str_replace('_',' ', $category) }}</h3>
             <div class="grid-2">

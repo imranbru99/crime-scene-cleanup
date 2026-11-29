@@ -1,29 +1,29 @@
 @extends('layouts.app')
 
-@section('title', 'SteriPath Biohazard Cleanup')
-@section('meta_description', 'Discreet trauma scene, bloodborne pathogen, and infectious disease cleanup across Dallas–Fort Worth by SteriPath Biohazard Cleanup.')
+@section('title', 'Ashcroft Scene Recovery')
+@section('meta_description', 'Discreet crime scene cleanup, trauma remediation, and blood & fluid recovery across Phoenix and Scottsdale by Ashcroft Scene Recovery.')
 
 @section('content')
 <section class="hero">
     <div class="wrap hero-inner">
-        <h1>SteriPath<br>Biohazard Cleanup</h1>
-        <p>24/7 trauma, bloodborne pathogen, and infectious disease remediation — unmarked vehicles, hospital-grade disinfection, compassionate crews across DFW.</p>
+        <h1>Ashcroft<br>Scene Recovery</h1>
+        <p>24/7 crime scene and trauma cleanup — unmarked vehicles, hospital-grade disinfection, and compassionate crews across the Phoenix metro.</p>
         <div class="hero-ctas">
             <a class="btn btn-primary" href="{{ route('contact') }}">Request emergency dispatch</a>
-            <a class="btn btn-ghost" href="{{ route('services') }}">View remediation services</a>
+            <a class="btn btn-ghost" href="{{ route('services') }}">View cleanup services</a>
         </div>
     </div>
 </section>
 
 <section class="section">
     <div class="wrap">
-        <h2>Remediation services</h2>
-        <p class="lede">Purpose-built biohazard protocols for homes, multifamily, fleets, and commercial sites — never a surface wipe over saturated materials.</p>
+        <h2>Cleanup services</h2>
+        <p class="lede">Purpose-built crime scene protocols for homes, apartments, fleets, and commercial sites — never a surface wipe over saturated materials.</p>
         <div class="grid-3">
             @foreach([
-                ['trauma-scene-cleanup','Trauma Scene Cleanup','Discreet trauma remediation with full PPE containment.','https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80'],
-                ['bloodborne-pathogen-remediation','Bloodborne Pathogen Remediation','ATP-aware cleaning of blood and OPIM.','https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80'],
-                ['infectious-disease-disinfection','Infectious Disease Disinfection','Hospital-grade disinfection after contagious events.','https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=1200&q=80'],
+                ['crime-scene-cleanup','Crime Scene Cleanup','Full-scene remediation after law enforcement releases the site.','https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=1200&q=80'],
+                ['homicide-trauma-remediation','Homicide & Trauma Remediation','Containment, removal, and disinfection of trauma environments.','https://images.unsplash.com/photo-1583947215259-38e31be8741a?auto=format&fit=crop&w=1200&q=80'],
+                ['suicide-unattended-death','Suicide & Unattended Death','Compassionate cleanup with discreet unmarked arrivals.','https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80'],
             ] as [$slug,$title,$blurb,$img])
                 <a class="service-tile" href="{{ route('services.show', $slug) }}">
                     <img src="{{ $img }}" alt="{{ $title }}">
@@ -39,10 +39,10 @@
 
 <section class="section" style="padding-top:0">
     <div class="wrap">
-        <h2>Why SteriPath</h2>
-        <p class="lede">DFW crews that treat PPE, dwell times, and waste manifests as non-negotiable — because shortcuts leave people at risk.</p>
+        <h2>Why Ashcroft</h2>
+        <p class="lede">Phoenix crews that treat PPE, dwell times, and waste manifests as non-negotiable — because shortcuts leave people at risk.</p>
         <div class="grid-3">
-            <div class="panel"><h3>Protocol-first</h3><p>Containment, hospital-grade chemistry, and ATP checks before we declare a space safe.</p></div>
+            <div class="panel"><h3>Protocol-first</h3><p>Containment, EPA-registered chemistry, and verification before we declare a space safe.</p></div>
             <div class="panel"><h3>Discreet response</h3><p>Unmarked vehicles and respectful communication for families, HOAs, and property teams.</p></div>
             <div class="panel"><h3>ERP-run jobs</h3><p>Quotes, crew schedules, PPE inventory, and invoices live in one operations stack.</p></div>
         </div>
@@ -52,12 +52,12 @@
 <section class="section" style="padding-top:0">
     <div class="wrap">
         <h2>Ops dashboard preview</h2>
-        <p class="lede">A glimpse of the SteriPath ERP used to dispatch crews, track PPE kits, and close invoices.</p>
+        <p class="lede">A glimpse of the Ashcroft ERP used to dispatch crews, track PPE kits, and close invoices.</p>
         <div class="dash-preview">
             <div>
                 <div class="grid-3" style="grid-template-columns:repeat(3,1fr)">
-                    <div class="metric"><strong>18</strong> Active jobs</div>
-                    <div class="metric"><strong>$96k</strong> Pipeline</div>
+                    <div class="metric"><strong>14</strong> Active jobs</div>
+                    <div class="metric"><strong>$88k</strong> Pipeline</div>
                     <div class="metric"><strong>24/7</strong> Dispatch</div>
                 </div>
                 <div class="bars">
@@ -83,7 +83,7 @@
 <section class="section" style="padding-top:0">
     <div class="wrap">
         <h2>From the field</h2>
-        <p class="lede">Guides for families, property managers, and insurers across DFW.</p>
+        <p class="lede">Guides for families, property managers, and insurers across the Valley.</p>
         <div class="grid-3">
             @forelse($posts as $post)
                 <a class="panel" href="{{ route('blog.show', $post->slug) }}">

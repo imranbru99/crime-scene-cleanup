@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', $service['title'])
 @section('content')
-<section class="hero" style="min-height:52vh;background:linear-gradient(108deg,rgba(7,26,36,.92),rgba(7,26,36,.4)),url('{{ $service['image'] }}') center/cover no-repeat;">
+<section class="hero" style="min-height:52vh;background:linear-gradient(108deg,rgba(20,28,36,.92),rgba(20,28,36,.4)),url('{{ $service['image'] }}') center/cover no-repeat;">
     <div class="wrap hero-inner">
         <h1>{{ $service['title'] }}</h1>
         <p>{{ $service['summary'] }}</p>
